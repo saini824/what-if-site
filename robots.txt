@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /what-if/
+Sitemap: https://ashishsaini.com/what-if/sitemap.xml
